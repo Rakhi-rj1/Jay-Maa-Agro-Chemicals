@@ -11,7 +11,7 @@ function Header() {
     {/* <!-- Navbar Start --> */}
     <nav className="navbar navbar-expand-lg bg-white navbar-light shadow-sm px-5 py-3 py-lg-0" id='home'>
         <a className="navbar-brand p-0">
-            <h2 className='text-primary'><img src="public/assets/img/jml.jpg" alt="" height="70" width="70"/>&nbsp;JAY MAA AGRO CHEMICALS</h2>
+            <h2 className='text-primary'><img src="/assets/img/jml.jpg" alt="" height="70" width="70"/>&nbsp;JAY MAA AGRO CHEMICALS</h2>
         </a>
 <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
             <span className="navbar-toggler-icon"></span>
