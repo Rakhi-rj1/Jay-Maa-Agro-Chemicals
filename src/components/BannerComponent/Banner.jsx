@@ -7,7 +7,7 @@ function Banner() {
         <div id="header-carousel" className="carousel slide carousel-fade" data-bs-ride="carousel">
             <div className="carousel-inner">
                 <div className="carousel-item active">
-                    <img className="w-100" src="/assets/img/banner.jpg" alt="Image"/>
+                    <img className="w-100" src="/assets/banner.jpg" alt="Image"/>
                     <div className="carousel-caption d-flex flex-column align-items-center justify-content-center">
                         <div className="p-3" style={{ maxWidth: '900px' }}>
                             {/* <!-- <h5 className="text-white text-uppercase">Search For Best Deals</h5> --> */}
